@@ -10,10 +10,10 @@ const ROUTES = [
   '/work',
   '/archive',
   '/studio',
-  '/writing',
   '/writing/php-vulnerabilities-october-2026',
   '/contact',
   '/privacy',
+  '/cookies',
   '/terms',
 ];
 

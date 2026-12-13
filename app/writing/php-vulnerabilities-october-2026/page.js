@@ -34,14 +34,9 @@ export default function PhpVulnerabilitiesArticle() {
       <div className="topbar">
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav">
-            <a href="/practice">Practice</a>
-            <a href="/work">Work</a>
-            <a href="/studio">Studio</a>
-            <a href="/writing" className="active">Writing</a>
-            <a href="/contact">Contact</a>
-          </nav>
-          <a href="/move-from-php#site-check" className="top-cta">Free site check</a>
+          <nav className="nav"><a href="/practice" className="active">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
+          <a href="/contact" className="top-cta">Start a project</a>
         </div>
       </div>
 
@@ -50,7 +45,7 @@ export default function PhpVulnerabilitiesArticle() {
           <header className="masthead">
             <div className="wrap">
               <div className="php-article-col">
-                <div className="eyebrow lab a kicker"><a href="/writing">Writing</a> · Advisory</div>
+                <div className="eyebrow lab a kicker"><a href="/move-from-php">Move from PHP</a> · Advisory</div>
                 <h1>The October 2026 PHP vulnerabilities: what they mean for small business websites</h1>
                 <p className="lead">Two serious flaws in PHP were fixed this week. Here&apos;s what happened, what to check today, and what to think about next.</p>
                 <p className="php-meta lab"><time dateTime={PUBLISHED}>23 October 2026</time> · Salaro</p>
@@ -113,16 +108,17 @@ export default function PhpVulnerabilitiesArticle() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Salaro</div>
-              <p>A UK web consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
+              <p>A UK-led digital consultancy with a delivery team in India. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
-            <div className="fcol"><p className="fh">Practice</p><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/move-from-php">Move from PHP</a><a href="/advise">Advise</a></div>
-            <div className="fcol"><p className="fh">Work</p><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-            <div className="fcol"><p className="fh">Contact</p><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="tel:+447485222490">07485 222490</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/move-from-php">Move from PHP</a><a href="/advise">Digital advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>
           <div className="foot-bot">
             <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · 39 Cater Gardens, Guildford, Surrey GU3 3BY</span>
-            <span className="lab">Practising since 1995</span>
-          </div>
+            <span className="lab">UK-led consultancy</span>
+          <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
         </div>
       </footer>
     </div>

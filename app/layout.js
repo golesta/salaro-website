@@ -4,7 +4,7 @@ import './globals.css';
 export const metadata = {
   metadataBase: new URL('https://www.salaro.com'),
   title: 'Salaro — UK-led digital consultancy',
-  description: 'A UK-led digital consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.',
+  description: 'Websites, online shops and digital products from a UK-led consultancy with a delivery team in India.',
 };
 
 // Use the dedicated viewport export for Next.js

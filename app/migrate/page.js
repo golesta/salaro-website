@@ -25,12 +25,13 @@ export default function MigratePage() {
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
           <nav className="nav">
-            <a href="/practice" className="active">Practice</a>
-            <a href="/work">Work</a>
-            <a href="/studio">Studio</a>
-            <a href="/writing">Writing</a>
+            <a href="/practice">Services</a>
+            <a href="/migrate" className="active">Migration</a>
+            <a href="/work">Our Work</a>
+            <a href="/studio">About</a>
             <a href="/contact">Contact</a>
           </nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="/contact" className="top-cta">Start a project</a>
         </div>
       </div>
@@ -38,12 +39,24 @@ export default function MigratePage() {
       <header className="masthead">
         <div className="wrap">
           <div className="grid">
-            <div className="rv">
-              <div className="eyebrow lab a kicker">Practice · Migrate</div>
-              <h1>Modernising legacy platforms with clarity.</h1>
-              <p className="lead">We help teams move from brittle, outdated systems to resilient digital platforms without losing stability, content, or momentum.</p>
+            <div className="migration-visual" aria-hidden="true">
+              <span className="migration-pill">Platform transition</span>
+              <svg viewBox="0 0 360 300" fill="none" className="migration-art">
+                <g stroke="#a8a89b" strokeWidth="1"><path d="M24 45H336M24 255H336M180 24V276" strokeDasharray="3 7"/><circle cx="180" cy="150" r="104" strokeDasharray="2 8"/></g>
+                <g stroke="#7a2f1c" fill="#f7eee4"><rect x="20" y="78" width="90" height="35" rx="5"/><rect x="20" y="120" width="90" height="35" rx="5"/><rect x="20" y="162" width="90" height="35" rx="5"/><path d="M33 95H70M33 137H70M33 179H70"/><circle cx="95" cy="95" r="3"/><circle cx="95" cy="137" r="3"/><circle cx="95" cy="179" r="3"/></g>
+                <g stroke="#8e9e89" strokeWidth="1.5"><path d="M110 95H130V150H150M110 137H150M110 179H130V150M210 150H230V95H250M210 150H250M230 150V205H250"/></g>
+                <g className="migration-flow" stroke="#7a2f1c" strokeWidth="2" strokeDasharray="5 12"><path d="M110 95H130V150H150M110 179H130V150H150M210 150H230V95H250M210 150H250M210 150H230V205H250"/></g>
+                <rect x="150" y="120" width="60" height="60" rx="12" fill="#e2e9df" stroke="#526b59"/><path d="M165 150l10 10 20-22" stroke="#526b59" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+                <g stroke="#526b59" fill="#e4ece3"><rect x="250" y="68" width="90" height="54" rx="7"/><rect x="250" y="130" width="90" height="40" rx="7"/><rect x="250" y="178" width="90" height="54" rx="7"/><path d="M262 82H328M262 143H328M262 192H328M262 205H306"/><path d="M263 108l15-10 12 4 24-12 13 3"/></g>
+                <g fill="#5c5348" fontSize="10" fontFamily="monospace" textAnchor="middle"><text x="65" y="225">LEGACY</text><text x="180" y="200">VALIDATE</text><text x="295" y="249">MODERN</text></g>
+              </svg>
+              <div className="migration-caption"><span>Audit · Transfer · Validate</span><span>01 — 04</span></div>
             </div>
-            <div className="aside rv">
+            <div className="migration-copy">
+              <div className="eyebrow lab a kicker">Practice · Migrate</div>
+              <h1>Modernising legacy platforms with <em className="it">clarity.</em></h1>
+              <p className="lead">We help teams move from brittle, outdated systems to resilient digital platforms without losing stability, content, or momentum.</p>
+            <div className="aside">
               <div className="row"><span className="k">Service</span><span className="v">Migrate</span></div>
               <div className="row"><span className="k">Focus</span><span className="v">Legacy uplift · Modern stack</span></div>
               <div className="row"><span className="k">Outcome</span><span className="v">Performance and maintainability</span></div>
@@ -51,23 +64,12 @@ export default function MigratePage() {
                 <a href="/contact" className="btn-line">Start a project <span className="arw">→</span></a>
               </div>
             </div>
+            </div>
           </div>
         </div>
       </header>
 
-      <section className="band">
-        <div className="wrap">
-          <div className="head-row rv">
-            <h2>Running a WordPress or PHP brochure site?</h2>
-            <div style={{ display: 'block', marginBottom: 0 }}>
-              <p className="desc">After the October 2026 PHP vulnerabilities, many small sites don&apos;t need a PHP server at all. We move them to Vercel with URLs, SEO, forms and email intact.</p>
-              <a href="/move-from-php" className="btn-line" style={{ marginTop: '24px' }}>Move from PHP <span className="arw">→</span></a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="band">
+      <section className="band migration-process">
         <div className="wrap">
           <div className="head-row rv">
             <h2>We bring older products into a modern operating model.</h2>
@@ -102,7 +104,7 @@ export default function MigratePage() {
         </div>
       </section>
 
-      <section className="band">
+      <section className="band migration-types">
         <div className="wrap">
           <div className="head-row rv">
             <h2>Built for complex migrations.</h2>
@@ -133,7 +135,7 @@ export default function MigratePage() {
         </div>
       </section>
 
-      <section className="band">
+      <section className="band migration-benefits">
         <div className="wrap">
           <div className="head-row rv">
             <h2>Why businesses migrate with Salaro.</h2>
@@ -164,7 +166,7 @@ export default function MigratePage() {
         </div>
       </section>
 
-      <section className="band">
+      <section className="band migration-platforms">
         <div className="wrap">
           <div className="head-row rv">
             <h2>Platform experience.</h2>
@@ -196,16 +198,17 @@ export default function MigratePage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Salaro</div>
-              <p>A UK web consultancy. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
+              <p>A UK-led digital consultancy with a delivery team in India. We build thoughtful, resilient digital products with clear decisions and practical delivery.</p>
             </div>
-            <div className="fcol"><h5>Practice</h5><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/move-from-php">Move from PHP</a><a href="/advise">Advise</a></div>
-            <div className="fcol"><h5>Work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="#">Guildford, Surrey</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
+            <div className="fcol"><h5>Services</h5><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/move-from-php">Move from PHP</a><a href="/advise">Digital advice</a></div>
+            <div className="fcol"><h5>Our Work</h5><a href="/work">Case studies</a><a href="/work">Project archive</a></div>
+            <div className="fcol"><h5>About</h5><a href="/studio">About Salaro</a></div>
+            <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><a href="/contact">Contact Salaro</a><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
           </div>
           <div className="foot-bot">
             <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · 39 Cater Gardens, Guildford, Surrey GU3 3BY</span>
-            <span className="lab">Practising since 1995</span>
-          </div>
+            <span className="lab">UK-led consultancy</span>
+          <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span></div>
         </div>
       </footer>
     </div>

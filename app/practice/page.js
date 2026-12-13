@@ -1,197 +1,146 @@
-'use client';
-import { useEffect } from 'react';
+import { SiteFooter, SiteHeader } from '../components/SiteChrome';
+
+const projectSteps = [
+  ['Strategy', 'Agree the goals, scope and approach before work begins.'],
+  ['Design', 'Shape and review the main pages and user journeys before development.'],
+  ['Develop', 'Build the agreed work with regular progress updates and review.'],
+  ['Launch', 'Prepare the site to go live and agree any further work separately.'],
+];
 
 export default function PracticePage() {
-  useEffect(() => {
-      const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
-        document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-  }, []);
-
   return (
-    <div className="p-practice">
-        <div className="topbar">
-          <div className="wrap">
-            <a href="/" className="brand">Sala<span>ro</span></a>
-            <nav className="nav"><a href="/practice" className="active">Practice</a><a href="/work">Work</a><a href="/studio">Studio</a><a href="/writing">Writing</a><a href="/contact">Contact</a></nav>
-            <a href="/contact" className="top-cta">Start a project</a>
+    <div className="p-practice practice-signature">
+      <SiteHeader active="services" />
+      <header className="hero drifting-field">
+        <div className="wrap">
+          <div className="hero-inner">
+            <div className="hero-copy">
+              <div className="eyebrow lab a">Services</div>
+              <div className="practice-hero-body">
+                <h1 className="serif">Digital work, <span className="rust">explained</span> clearly.</h1>
+                <p className="sub">Salar Golestanian leads the business from the UK, working with an experienced delivery team in India. Together, we plan, design, build and launch websites and digital products.</p>
+                <div className="practice-hero-actions">
+                  <a href="/contact" className="practice-project-cta">Start a conversation <span aria-hidden="true">→</span></a>
+                  <a href="/work" className="practice-work-cta">Explore our work <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <div className="practice-hero-details">
+                <div className="practice-hero-disciplines lab"><span>Strategy</span><span>Design</span><span>Development</span></div>
+              </div>
+            </div>
+            <div className="hero-viz">
+              <div className="viz-cap"><span className="lab a">How we work</span><span className="lab">UK-led · delivery team in India</span></div>
+              <div className="practice-globe-art" role="img" aria-label="A connected digital delivery team">
+                <svg viewBox="0 0 680 380" aria-hidden="true">
+                  <defs>
+                    <pattern id="practiceDots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#526b59" opacity=".65" /></pattern>
+                     <radialGradient id="practiceSphere" cx="35%" cy="28%" r="75%"><stop stopColor="#fffdf8" /><stop offset="1" stopColor="#e7d8c3" /></radialGradient>
+                    <linearGradient id="practiceOrbit"><stop stopColor="#b5c7b7" /><stop offset="1" stopColor="#b46a42" /></linearGradient>
+                  </defs>
+                  <ellipse cx="340" cy="190" rx="290" ry="95" transform="rotate(-17 340 190)" fill="none" stroke="url(#practiceOrbit)" strokeDasharray="3 7" />
+                  <circle cx="340" cy="190" r="142" fill="url(#practiceSphere)" stroke="#cdbba3" />
+                  <g fill="none" stroke="#cbbda9" strokeWidth="1" opacity=".65">
+                    <ellipse cx="340" cy="190" rx="72" ry="142" />
+                    <ellipse cx="340" cy="190" rx="118" ry="142" />
+                    <ellipse cx="340" cy="190" rx="142" ry="48" />
+                    <ellipse cx="340" cy="190" rx="142" ry="98" />
+                  </g>
+                  <g fill="url(#practiceDots)" opacity=".8"><path d="M257 91l38 -20 36 13 12 24 39 7 28 27 -16 24 -37 -3 -17 26 -31 -12 -15 -34 -31 -12Z"/><path d="M305 181l36 4 31 25 -10 42 -26 48 -20 -19 -10 -39 -23 -30Z"/><path d="M390 117l45 5 28 29 13 42 -20 30 -24 -13 -12 -35 -30 -17Z"/></g>
+                   <path className="signature-orbit" d="M225 154C270 74 402 82 456 211" fill="none" stroke="#b5735a" strokeWidth="5" opacity=".22" />
+                   <path d="M225 154C270 74 402 82 456 211" fill="none" stroke="#7a2f1c" strokeWidth="2" />
+                  <circle className="signature-beacon" cx="225" cy="154" r="15" fill="none" stroke="#7a2f1c" />
+                   <circle className="signature-beacon" cx="456" cy="211" r="15" fill="none" stroke="#526b59" />
+                   <circle cx="225" cy="154" r="8" fill="#7a2f1c" />
+                  <circle cx="456" cy="211" r="8" fill="#526b59" />
+                  <text x="225" y="136" textAnchor="middle" fill="#5c5348" fontFamily="monospace" fontSize="13">UK</text>
+                  <text x="456" y="237" textAnchor="middle" fill="#5c5348" fontFamily="monospace" fontSize="13">INDIA</text>
+                </svg>
+              </div>
+              <div className="practice-proof-grid">
+                <div><b>UK</b><span>Business led by Salar</span></div>
+                <div><b>India</b><span>Experienced delivery team</span></div>
+              </div>
+            </div>
           </div>
         </div>
+      </header>
 
-
-        <header className="hero drifting-field">
-          <div className="wrap">
-            <div className="hero-inner">
-              <div className="hero-copy">
-                <div className="eyebrow lab a">Our identity</div>
-                <h1 className="serif">
-                  <span className="reveal-line"><span>Built by People.</span></span>
-                  <span className="reveal-line"><span><span className="rust">Engineered</span> for</span></span>
-                  <span className="reveal-line"><span>Performance.</span></span>
-                </h1>
-                <p className="sub">Behind every exceptional digital platform is a dedicated collective of strategists, developers, visual artists, and project directors working with a calm approach.</p>
-              </div>
-              <div className="hero-viz">
-                <div className="viz-cap"><span className="lab a">Performance index</span><span className="lab">2003 — 2026</span></div>
-                <svg className="linechart" viewBox="0 0 400 210" aria-hidden="true">
-                  <line className="grid" x1="30" y1="180" x2="382" y2="180"/>
-                  <line className="grid" x1="30" y1="130" x2="382" y2="130"/>
-                  <line className="grid" x1="30" y1="80" x2="382" y2="80"/>
-                  <path className="area" d="M30,153 L88,129 L146,138 L204,102 L262,84 L320,60 L378,33 L378,180 L30,180 Z"/>
-                  <path className="line" d="M30,153 L88,129 L146,138 L204,102 L262,84 L320,60 L378,33"/>
-                  <circle className="end" cx="378" cy="33" r="4"/>
-                </svg>
-                <div className="axis"><span>2003</span><span>2012</span><span>2020</span><span>2026</span></div>
-                <div className="kpis">
-                  <div><b className="serif">99.9%</b><span>Reliability</span></div>
-                  <div><b className="serif">24/7</b><span>Support</span></div>
-                  <div><b className="serif">UK-led</b><span>Strategy</span></div>
-                </div>
-              </div>
-            </div>
-            <a href="#s01" className="scroll"><span className="lab">Scroll for more</span><span className="chev"></span></a>
+      <nav className="practice-index" aria-label="On this page">
+        <div className="wrap">
+          <span className="lab">Explore the practice</span>
+          <div className="practice-index-links">
+            <a href="#project">How a project works <span aria-hidden="true">↘</span></a>
+            <a href="#team">Who you work with <span aria-hidden="true">↘</span></a>
           </div>
-        </header>
+        </div>
+      </nav>
 
-        <div className="signal-line"></div>
-
-        <section className="row contour-drift" id="s01">
-          <div className="wrap"><div className="grid">
-            <div className="rowhead rv">
-              <div className="num lab a">(01)</div>
-              <h2 className="serif">We approach technical delivery with <span className="rust">absolute precision</span>.</h2>
+      <section className="row contour-drift client-delivery" id="project">
+        <div className="wrap">
+          <div className="grid">
+            <div className="rowhead rv in">
+              <div className="num lab a">01 / How a project works</div>
+              <h2 className="serif">Clear steps, <span className="rust">from the start.</span></h2>
+              <div className="practice-process-art" aria-hidden="true"><svg viewBox="0 0 420 180" fill="none" stroke="currentColor" strokeWidth="1.3"><path d="M55 90H365" strokeDasharray="4 5"/><path className="practice-moving" d="M55 90H365"/>{[55,158,261,365].map((x,i)=><g key={x} style={{'--step':i}}><rect x={x-34} y="56" width="68" height="68" rx="5" fill="#faf8f2"/><circle className="practice-node-glow" cx={x} cy="90" r="29" stroke="#b5735a"/><text x={x} y="150" textAnchor="middle" stroke="none" fill="currentColor" fontSize="10" fontFamily="monospace">{['STRATEGY','DESIGN','DEVELOP','LAUNCH'][i]}</text></g>)}<path d="M40 103V78H70V103M46 96L54 87L61 92L67 82M140 75H176V105H140ZM140 83H176M151 83V105M252 81L242 90L252 99M270 81L280 90L270 99M265 77L257 103M350 90L361 101L380 79" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"/></svg></div>
             </div>
-            <div className="content rv">
-              <p>We firmly believe that impactful software engineering is rooted in authentic relationships. To us, technology should always be accompanied by intuitive, responsive, and collaborative client service.</p>
-              <p>We shape bespoke digital ecosystems around your goals, combining practical technical delivery with resilient foundations that are built to last.</p>
+            <div className="content rv in">
+              <p>We start by understanding your business, your customers and what needs to change. You see the plan and the design before development begins. Our team shares progress as it builds, then prepares the site for launch.</p>
+              <ul className="client-flow">
+                {projectSteps.map(([title, description], index) => (
+                  <li key={title}>
+                    <span className="client-node" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    <svg className="practice-stage-icon" viewBox="0 0 100 60" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><rect x="10" y="8" width="80" height="44" rx="3"/><path d="M10 17H90"/>{index===0?<><path d="M22 43L40 31L54 36L78 23"/><circle className="practice-node-glow" cx="78" cy="23" r="5"/></>:index===1?<><path d="M20 24H47V44H20ZM55 24H80M55 31H80M55 38H72"/><path className="practice-moving" d="M20 24H47V44H20Z"/></>:index===2?<><path d="M38 25L27 34L38 43M62 25L73 34L62 43M55 22L45 46"/><path className="practice-moving" d="M20 48H80"/></>:<><circle cx="50" cy="34" r="13"/><path className="practice-moving" d="M42 34L48 40L59 28"/></>}</svg>
+                    <strong>{title}</strong>
+                    <small>{description}</small>
+                  </li>
+                ))}
+              </ul>
             </div>
-          </div></div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-
-        <section className="row">
-          <div className="wrap"><div className="grid">
-            <div className="rowhead rv">
-              <div className="num lab a">(02)</div>
-              <h2 className="serif">Practising since <span className="rust">1995</span></h2>
+      <section className="row client-global" id="team">
+        <div className="wrap">
+          <div className="grid">
+            <div className="rowhead rv in">
+              <div className="num lab a">02 / Who you work with</div>
+              <h2 className="serif">UK-led. <span className="rust">Delivered together.</span></h2>
+              <div className="practice-team-art" aria-hidden="true"><svg viewBox="0 0 420 180" fill="none" stroke="currentColor" strokeWidth="1.3"><path d="M82 90C155 12 265 12 338 90M82 90C155 168 265 168 338 90" strokeDasharray="4 6"/><path className="practice-moving" d="M82 90C155 12 265 12 338 90"/><path className="practice-moving reverse" d="M338 90C265 168 155 168 82 90"/>{[82,338].map((x,i)=><g key={x} style={{'--step':i*2}}><circle cx={x} cy="90" r="39" fill="#faf8f2"/><circle className="practice-node-glow" cx={x} cy="90" r="46"/><circle cx={x} cy="80" r="10"/><path d={`M${x-19} 108Q${x} 87 ${x+19} 108`}/><text x={x} y="151" textAnchor="middle" stroke="none" fill="currentColor" fontSize="12" fontFamily="monospace">{i?'INDIA':'UK'}</text></g>)}<rect x="185" y="70" width="50" height="40" rx="4" fill="#faf8f2"/><path d="M195 82H225M195 90H218M195 98H225"/></svg></div>
             </div>
-            <div className="content rv">
-              <p>Salaro has been building thoughtful digital products since 1995, working with clients who need clarity, quality, and a calm approach to change. Our background in design and digital delivery gives us a strong grounding in both product thinking and practical implementation.</p>
-              <p>We specialise in modernising legacy frameworks into fluid, high-conversion web experiences, intuitive content systems, custom e-commerce products, and cohesive digital identities. Our work is guided by UK-led strategy supported by an international development team.</p>
-              <div className="caps">
-                <div className="lab">Cross-industry capabilities span</div>
-                <div className="cap-tags">
-                  <span>Finance</span><span>Hospitality</span><span>Premium Retail</span><span>Manufacturing</span><span>Corporate Services</span>
-                </div>
-              </div>
-            </div>
-          </div></div>
-        </section>
-
-
-        <section className="row">
-          <div className="wrap"><div className="grid">
-            <div className="rowhead rv">
-              <div className="num lab a">(03)</div>
-              <h2 className="serif">Global Capability. <span className="rust">Uninterrupted</span> Support.</h2>
-              <p className="sub">True operational agility requires seamless execution across borders. Salaro addresses this through a synchronised international ecosystem.</p>
-            </div>
-            <div className="content rv">
+            <div className="content rv in">
               <div className="loc">
-                <span className="ic"><svg viewBox="0 0 24 24"><path d="M12 22 C12 22 5 14 5 9 a7 7 0 0 1 14 0 C19 14 12 22 12 22Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
-                <div><h4 className="serif">Salaro United Kingdom</h4><p>UK-led strategy, client partnership, and product direction for the work that matters most.</p></div>
+                <span className="ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 22C12 22 5 14 5 9a7 7 0 0 1 14 0c0 5-7 13-7 13Z" /><circle cx="12" cy="9" r="2.5" /></svg>
+                </span>
+                <div><h4 className="serif">Salar Golestanian · UK</h4><p>You work directly with Salar in the UK.</p></div>
               </div>
               <div className="loc">
-                <span className="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12 H21 M12 3 a14 14 0 0 1 0 18 a14 14 0 0 1 0 -18"/></svg></span>
-                <div><h4 className="serif">International delivery team</h4><p>An international development team supports implementation, systems thinking, and thoughtful product care.</p></div>
+                <span className="ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12H21M12 3a14 14 0 0 1 0 18" /></svg>
+                </span>
+                <div><h4 className="serif">Delivery team · India</h4><p>Our delivery team in India works with him on design, development and project delivery.</p></div>
               </div>
-              <p className="loc-note">By combining UK-led strategy with an international delivery team, we maintain a transparent and dependable workflow that keeps the work moving without unnecessary complexity.</p>
-            </div>
-          </div></div>
-        </section>
-
-
-        <section className="trust">
-          <div className="wrap">
-            <div className="rv">
-              <div className="num lab a">(04)</div>
-              <h2 className="serif">Why growing businesses <span className="rust">choose</span> Salaro</h2>
-              <p className="sub">Choosing a digital partner is a serious decision, and it helps when the process feels calm, clear and practical.</p>
-            </div>
-            <div className="trust-cols rv">
-              <div className="tcol"><div className="n">01</div><h4 className="serif">Transparent Execution</h4><p>We eliminate project ambiguity through rigorous management methodologies, keeping you fully informed at every milestone.</p></div>
-              <div className="tcol"><div className="n">02</div><h4 className="serif">Practical Partnership</h4><p>We stay close to the work, make clear recommendations, and help teams move from idea to delivery without the usual agency friction.</p></div>
-              <div className="tcol"><div className="n">03</div><h4 className="serif">Measured Delivery</h4><p>Thoughtful planning, reliable implementation, and clear communication reduce risk while keeping the experience calm and effective.</p></div>
+              <div className="client-connection"><span>Salar leads your project</span><i aria-hidden="true" /><span>Our team delivers the work</span></div>
+              <p className="loc-note">We agree who is doing what, how we will communicate and what is included before the project starts.</p>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-
-        <section className="qband">
-          <div className="wrap rv">
-            <blockquote className="serif">We build bespoke digital products with clear thinking, calm delivery, and no unnecessary complexity.</blockquote>
-          </div>
-        </section>
-
-
-        <section className="exp">
-          <div className="wrap">
-            <div className="head rv">
-              <div className="num lab a">(05)</div>
-              <h2 className="serif">Areas of <span className="rust">Expertise</span></h2>
-            </div>
-            <div className="exp-grid rv">
-              <div className="exp-item">
-                <span className="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 12 l2 2 4-4"/></svg></span>
-                <div><h4 className="serif">Bespoke UI/UX Design &amp; Brand Strategy</h4><p>Crafting visual identities that resonate and interfaces that convert.</p></div>
-              </div>
-              <div className="exp-item">
-                <span className="ic"><svg viewBox="0 0 24 24"><path d="M8 9 l-4 3 4 3 M16 9 l4 3 -4 3 M13 7 l-2 10"/></svg></span>
-                <div><h4 className="serif">Practical Web &amp; Application Architecture</h4><p>Resilient technical foundations designed for performance, clarity, and long-term support.</p></div>
-              </div>
-              <div className="exp-item">
-                <span className="ic"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="10" y1="18" x2="14" y2="18"/></svg></span>
-                <div><h4 className="serif">Mobile Software Engineering</h4><p>Fluid, high-conversion mobile environments built for modern users.</p></div>
-              </div>
-              <div className="exp-item">
-                <span className="ic"><svg viewBox="0 0 24 24"><path d="M4 16 l5-5 4 4 7-8"/><path d="M20 7 h-4 M20 7 v4"/></svg></span>
-                <div><h4 className="serif">Targeted Digital Acquisition &amp; Marketing</h4><p>Strategic campaigns that drive measurable business outcomes.</p></div>
-              </div>
+      <section className="cta" id="start-project">
+        <div className="wrap">
+          <div className="rv in">
+            <div className="lab">Ready to start?</div>
+            <h2 className="serif">Let's talk through your <em>project</em>.</h2>
+            <div className="btns">
+              <a href="/contact" className="btn-primary">Start a conversation <span>→</span></a>
+              <a href="/work" className="btn-ghost">Explore our work</a>
             </div>
           </div>
-        </section>
-
-
-        <section className="cta">
-          <div className="wrap">
-            <div className="rv">
-              <div className="lab">Ready to start?</div>
-              <h2 className="serif">Let's build something <em>exceptional</em>.</h2>
-              <div className="btns">
-                <a href="/contact" className="btn-primary">Start a conversation <span>→</span></a>
-                <a href="tel:+447485222490" className="btn-ghost">07485 222490</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-
-        <footer className="dark-lattice">
-          <div className="cols">
-            <div className="foot-top">
-              <div>
-                <div className="fbrand">Salaro</div>
-                <p>A UK-led digital consultancy. Practising since 1995.</p>
-              </div>
-              <div className="fcol"><h5>Practice</h5><a href="/build">Build</a><a href="/migrate">Migrate</a><a href="/move-from-php">Move from PHP</a><a href="/advise">Advise</a></div>
-              <div className="fcol"><h5>Work</h5><a href="/work">Recent projects</a><a href="/archive">Archive</a></div>
-              <div className="fcol"><h5>Contact</h5><a href="mailto:hello@salaro.com">hello@salaro.com</a><span>Guildford, Surrey</span><a href="https://uk.linkedin.com/in/salaro">LinkedIn</a></div>
-            </div>
-            <div className="foot-bot">
-              <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · 39 Cater Gardens, Guildford, Surrey GU3 3BY</span>
-              <span className="lab">Practising since 1995</span>
-            </div>
-          </div>
-        </footer>
+        </div>
+      </section>
+      <SiteFooter />
     </div>
   );
 }
