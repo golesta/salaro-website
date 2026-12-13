@@ -94,7 +94,7 @@ export async function POST(request) {
         <p>Hi ${safeName},</p>
         <p>${isSiteCheck
           ? "Thank you for asking us to look at your website. We'll review it and reply with our honest view, usually within one working day."
-          : "Thank you for getting in touch. We've received your message and will reply within one morning."}</p>
+          : "Thank you for getting in touch. We've received your message and will reply within one working day."}</p>
         <hr style="border:none;border-top:1px solid #ddd;margin:24px 0"/>
         <p style="color:#666;font-size:13px"><strong>${isSiteCheck ? 'Your request:' : 'Your message:'}</strong></p>
         ${safeCompany ? `<p style="color:#666;font-size:13px"><strong>Company:</strong> ${safeCompany}</p>` : ''}

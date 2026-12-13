@@ -8,11 +8,12 @@ export const metadata = {
 export default function PrivacyPage() {
   return (
     <LegalPageClient>
-      <div className="p-legal">
+      <div className="p-legal privacy-editorial">
       <div className="topbar">
         <div className="wrap">
           <a href="/" className="brand">Sala<span>ro</span></a>
-          <nav className="nav"><a href="/practice">Practice</a><a href="/work">Work</a><a href="/studio">Studio</a><a href="/writing">Writing</a><a href="/contact">Contact</a></nav>
+          <nav className="nav"><a href="/practice">Services</a><a href="/migrate">Migration</a><a href="/work">Our Work</a><a href="/studio">About</a><a href="/contact">Contact</a></nav>
+          <button type="button" className="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu"><span className="menu-icon" aria-hidden="true"></span><span className="menu-label">Menu</span></button>
           <a href="/contact" className="top-cta">Start a project</a>
         </div>
       </div>
@@ -20,57 +21,63 @@ export default function PrivacyPage() {
       <header className="hero">
         <div className="wrap">
           <div className="hero-inner">
+            <div className="hero-viz rv" aria-hidden="true">
+              <div className="privacy-label">Legal / Data privacy</div>
+              <div className="privacy-art">
+                <svg viewBox="0 0 420 240" fill="none">
+                  <g stroke="#b9c5b6"><circle cx="210" cy="120" r="88"/><circle cx="210" cy="120" r="105" strokeDasharray="2 7"/><path d="M20 60H100L145 95M20 180H100L145 145M400 60H320L275 95M400 180H320L275 145"/></g>
+                  <g className="privacy-flow" stroke="#7a2f1c" strokeWidth="2" strokeDasharray="5 13"><path d="M20 60H100L145 95M20 180H100L145 145M400 60H320L275 95M400 180H320L275 145"/></g>
+                  <g fill="#f8f5ed" stroke="#879b88"><rect x="12" y="44" width="44" height="32" rx="4"/><rect x="12" y="164" width="44" height="32" rx="4"/><rect x="364" y="44" width="44" height="32" rx="4"/><rect x="364" y="164" width="44" height="32" rx="4"/></g>
+                  <g stroke="#526b59" strokeWidth="1.5"><path d="M22 54H46M22 62H38M22 174H46M22 182H38M374 54H398M374 62H390M374 174H398M374 182H390"/></g>
+                  <path d="M210 45L273 70V120C273 158 245 181 210 198C175 181 147 158 147 120V70Z" fill="#e1e9df" stroke="#526b59" strokeWidth="1.5"/>
+                  <path d="M210 57L261 78V120C261 151 239 172 210 185C181 172 159 151 159 120V78Z" stroke="#a4b5a2"/>
+                  <g stroke="#7a2f1c" strokeWidth="2"><rect x="190" y="109" width="40" height="35" rx="5" fill="#f8f5ed"/><path d="M198 109V99A12 12 0 0 1 222 99V109"/><circle cx="210" cy="122" r="3"/><path d="M210 125V133"/></g>
+                  <circle className="privacy-pulse" cx="210" cy="120" r="76" stroke="#526b59"/>
+                </svg>
+              </div>
+              <div className="privacy-caption">SALARO / PRIVACY POLICY</div>
+            </div>
             <div className="hero-copy rv">
-              <div className="eyebrow lab a">Privacy</div>
+              <div className="privacy-label">Privacy</div>
               <h1 className="serif">Privacy policy for <span className="it">Salaro</span></h1>
               <p className="sub">How we collect, use and protect the personal data of clients, collaborators and visitors to our site.</p>
-            </div>
-            <div className="hero-viz rv" aria-hidden="true">
-              <svg viewBox="0 0 360 260" width="100%" height="100%">
-                <rect x="16" y="30" width="128" height="32" rx="8" fill="rgba(122,47,28,.08)"/>
-                <rect x="16" y="82" width="232" height="22" rx="6" fill="rgba(122,47,28,.12)"/>
-                <rect x="16" y="122" width="192" height="22" rx="6" fill="rgba(122,47,28,.12)"/>
-                <rect x="16" y="162" width="272" height="22" rx="6" fill="rgba(122,47,28,.12)"/>
-                <rect x="16" y="206" width="114" height="28" rx="10" fill="rgba(122,47,28,.18)"/>
-                <circle cx="286" cy="72" r="28" fill="rgba(122,47,28,.16)"/>
-                <path d="M260 60 L298 60 L298 84 L260 84 Z" fill="rgba(255,255,255,.95)"/>
-                <circle cx="286" cy="72" r="8" fill="var(--accent)"/>
-              </svg>
+              <nav className="privacy-index" aria-label="Privacy policy sections">
+                <a href="#commitment">01 / Our commitment</a><a href="#collection">02 / Information we collect</a><a href="#usage">03 / How we use your data</a>
+              </nav>
             </div>
           </div>
         </div>
       </header>
 
-      <section className="section rv">
+      <section className="section rv" id="commitment">
         <div className="wrap">
-          <h2>Our commitment</h2>
-          <p>We treat privacy as a foundational part of every engagement. Data is only collected where it is essential, handled securely, and retained only as long as it supports the delivery of our services.</p>
+          <div className="privacy-heading"><span aria-hidden="true">01</span><h2>Our commitment</h2></div>
+          <div className="privacy-body">
+          <p>We use the details you send us to respond to enquiries and manage client relationships. We handle personal data carefully and retain it only as long as needed for those purposes or to meet legal obligations.</p>
+          </div>
         </div>
       </section>
 
-      <section className="section rv">
+      <section className="section rv" id="collection">
         <div className="wrap">
-          <h2>Information we collect</h2>
-          <p>We collect the data you provide directly, such as contact details and project requirements, along with technical information for site performance and security.</p>
+          <div className="privacy-heading"><span aria-hidden="true">02</span><h2>Information we collect</h2></div>
+          <div className="privacy-body">
+          <p>We collect the information you provide in a contact form or email, such as your name, email address, company and message. Our hosting provider may process basic technical information to deliver and secure the site.</p>
           <ul>
             <li>Contact form submissions and email correspondence</li>
-            <li>Usage data for website analytics</li>
-            <li>Cookies required for basic site operation</li>
+            <li>Spam protection: our forms use Cloudflare Turnstile to check that submissions come from a person rather than an automated bot. Turnstile processes limited technical information from your browser, such as your IP address and browser details, and does not use it for advertising. See the <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener noreferrer">Cloudflare Turnstile Privacy Addendum</a>.</li>
+            <li>We do not use analytics, advertising or tracking cookies; see our <a href="/cookies">Cookie Policy</a>.</li>
           </ul>
+          </div>
         </div>
       </section>
 
-      <section className="section rv">
+      <section className="section rv" id="usage">
         <div className="wrap">
-          <h2>How we use your data</h2>
-          <p>Data is used only to respond to inquiries, manage client relationships and improve the experience of our website. We do not sell or share your personal data to third parties for marketing purposes.</p>
-        </div>
-      </section>
-
-      <section className="section rv">
-        <div className="wrap">
-          <h2>Spam protection</h2>
-          <p>Our contact forms use Cloudflare Turnstile to check that submissions come from a person rather than an automated bot. To do this, Turnstile processes limited technical information from your browser, such as your IP address and browser details. It does not use this information for advertising. Cloudflare&apos;s handling of this data is described in the <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener noreferrer">Cloudflare Turnstile Privacy Addendum</a>.</p>
+          <div className="privacy-heading"><span aria-hidden="true">03</span><h2>How we use your data</h2></div>
+          <div className="privacy-body">
+          <p>Contact form submissions are emailed to us using our email delivery provider, Resend. We use the information to respond to your enquiry and do not sell it or use it for third-party marketing.</p>
+          </div>
         </div>
       </section>
 
@@ -79,29 +86,33 @@ export default function PrivacyPage() {
           <div className="foot-top">
             <div>
               <div className="fbrand">Sala<span>ro</span></div>
-              <p>A UK-led digital consultancy. Practising since 1995.</p>
+              <p>A UK-led digital consultancy with a delivery team in India.</p>
             </div>
             <div className="fcol">
-              <h5>Pages</h5>
-              <a href="/">Home</a>
-              <a href="/practice">Practice</a>
-              <a href="/work">Work</a>
-              <a href="/studio">Studio</a>
+              <h5>Services</h5>
+              <a href="/practice">Services</a>
+              <a href="/migrate">Migration</a><a href="/move-from-php">Move from PHP</a>
+              <a href="/advise">Digital advice</a>
             </div>
             <div className="fcol">
-              <h5>Legal</h5>
-              <a href="/privacy">Privacy</a>
-              <a href="/terms">Terms</a>
+              <h5>Our Work</h5>
+              <a href="/work">Case studies</a>
+              <a href="/work">Project archive</a>
             </div>
             <div className="fcol">
-              <h5>Connect</h5>
+              <h5>About</h5>
+              <a href="/studio">About Salaro</a>
+            </div>
+            <div className="fcol">
+              <h5>Contact</h5>
               <a href="mailto:hello@salaro.com">hello@salaro.com</a>
-              <a href="https://uk.linkedin.com/in/salaro">LinkedIn</a>
+              <a href="/contact">Contact Salaro</a>
             </div>
           </div>
           <div className="foot-bot">
             <span className="lab">© 2026 Salaro · a trading name of S. Golestanian, sole trader · 39 Cater Gardens, Guildford, Surrey GU3 3BY</span>
-            <span className="lab">Practising since 1995</span>
+            <span className="lab">UK-led consultancy</span>
+            <span className="site-footer-legal"><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookie Policy</a><a href="/terms">Terms and Conditions</a></span>
           </div>
         </div>
       </footer>
